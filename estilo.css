@@ -1,0 +1,12 @@
+body { margin: 0; background: #f4ecd8; color: #2b2116; font-family: Georgia, "Times New Roman", serif; line-height: 1.6; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 20px; text-align: center; }
+main.texto { text-align: left; }
+.logo { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; box-shadow: 0 2px 12px rgba(0,0,0,.25); }
+h1 { font-size: 2.2em; margin: .4em 0 .2em; }
+h2 { color: #8a6418; margin-top: 1.6em; }
+.lema { font-size: 1.15em; }
+a { color: #8a6418; }
+.redes { list-style: none; padding: 0; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.redes a { display: inline-block; padding: 8px 18px; border: 2px solid #8a6418; border-radius: 24px; text-decoration: none; font-weight: bold; }
+.redes a:hover { background: #8a6418; color: #f4ecd8; }
+footer { text-align: center; padding: 24px; font-size: .9em; border-top: 1px solid #d8c9a6; }
